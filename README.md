@@ -14,7 +14,7 @@ A multipurpose Telegram bot written in Python with [python-telegram-bot](https:/
 ## Installation
 
 ```bash
-git clone https://github.com/sayohelloworld/MultiBot-Telegram
+git clone https://github.com/mehdisurgit/MultiBot-Telegram
 cd MultiBot-Telegram
 pip install python-telegram-bot
 ```
@@ -54,4 +54,4 @@ MultiBot-Telegram/
 
 ## Author
 
-Developed by @sayohelloworld.
+Developed by @mehdisurgit.
